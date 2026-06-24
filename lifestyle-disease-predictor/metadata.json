@@ -1,0 +1,6 @@
+{
+  "name": "PrismDx AI",
+  "description": "PrismDx AI is a research-grade artificial intelligence platform for lifestyle disease prediction, clinical risk intelligence, explainable AI, preventive healthcare, digital epidemiology, and personalized wellness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

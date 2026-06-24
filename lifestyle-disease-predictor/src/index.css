@@ -1,0 +1,331 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;805&family=JetBrains+Mono:wght@450;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes orbit {
+  0% {
+    transform: rotate(0deg) translateX(40px) rotate(0deg);
+  }
+  50% {
+    transform: rotate(180deg) translateX(80px) rotate(-180deg);
+  }
+  100% {
+    transform: rotate(360deg) translateX(40px) rotate(-360deg);
+  }
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: translateY(0px) scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-8px) scale(1.2);
+    filter: drop-shadow(0 0 4px rgba(251, 191, 36, 0.6));
+  }
+}
+
+.animate-orbit {
+  animation: orbit 32s infinite linear;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 12s infinite ease-in-out;
+}
+
+.animate-twinkle {
+  animation: twinkle 6s infinite ease-in-out;
+}
+
+/* Premium Dark Web kit scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #030303;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+  border: 2px solid #030303;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4f46e5;
+}
+
+/* Glossy shine element and 3D card layout improvements */
+@keyframes gloss-shine {
+  0% {
+    transform: translateX(-150%) rotate(25deg);
+  }
+  50% {
+    transform: translateX(150%) rotate(25deg);
+  }
+  105% {
+    transform: translateX(150%) rotate(25deg);
+  }
+}
+
+.animate-gloss-shine {
+  animation: gloss-shine 4s infinite ease-in-out;
+}
+
+/* Outstanding 3D glossy layouts */
+.glossy-panel {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.03) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.4), inset 0 1px 0 0 rgba(255, 255, 255, 0.2);
+}
+
+.light .glossy-panel {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0.4) 100%) !important;
+  border: 1px solid rgba(13, 148, 136, 0.18) !important;
+  box-shadow: 0 15px 30px -10px rgba(13, 148, 136, 0.08), inset 0 1px 0 0 rgba(255, 255, 255, 0.6) !important;
+}
+
+/* Custom styled glossy panels */
+.cyber-panel {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(15, 17, 26, 0.8) 0%, rgba(22, 25, 38, 0.6) 100%) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 15px 35px 0 rgba(0, 0, 0, 0.45), inset 0 1px 1px 0 rgba(255, 255, 255, 0.08) !important;
+}
+
+.cyber-panel-amber {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(18, 14, 10, 0.8) 0%, rgba(28, 20, 10, 0.6) 100%) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(245, 158, 11, 0.25) !important;
+  box-shadow: 0 12px 36px 0 rgba(0, 0, 0, 0.4), inset 0 1px 1px 0 rgba(245, 158, 11, 0.15) !important;
+}
+
+.cyber-panel-teal {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(10, 18, 16, 0.8) 0%, rgba(10, 28, 24, 0.6) 100%) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(20, 184, 166, 0.25) !important;
+  box-shadow: 0 12px 36px 0 rgba(0, 0, 0, 0.4), inset 0 1px 1px 0 rgba(20, 184, 166, 0.15) !important;
+}
+
+.cyber-panel-indigo {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(12, 14, 24, 0.8) 0%, rgba(16, 18, 32, 0.6) 100%) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(13, 148, 136, 0.25) !important;
+  box-shadow: 0 12px 36px 0 rgba(0, 0, 0, 0.4), inset 0 1px 1px 0 rgba(13, 148, 136, 0.15) !important;
+}
+
+.cyber-panel-rose {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(22, 12, 16, 0.8) 0%, rgba(32, 16, 20, 0.6) 100%) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(244, 63, 94, 0.25) !important;
+  box-shadow: 0 12px 36px 0 rgba(0, 0, 0, 0.4), inset 0 1px 1px 0 rgba(244, 63, 94, 0.15) !important;
+}
+
+/* HIGH-FIDELITY SYSTEM LIGHT THEME OVERRIDES */
+.light {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+.light .bg-slate-950,
+.light .bg-slate-900,
+.light .bg-slate-900\/95,
+.light .bg-slate-900\/90,
+.light .bg-slate-900\/80,
+.light .bg-slate-900\/70,
+.light .bg-slate-900\/60,
+.light .bg-slate-900\/50,
+.light .bg-slate-900\/40,
+.light .bg-slate-900\/30,
+.light .bg-slate-900\/20,
+.light .bg-slate-950\/95,
+.light .bg-slate-950\/90,
+.light .bg-slate-950\/80,
+.light .bg-slate-950\/70,
+.light .bg-slate-950\/60,
+.light .bg-slate-950\/40,
+.light .bg-indigo-500\/10,
+.light .bg-indigo-500\/5,
+.light .bg-teal-500\/10,
+.light .bg-slate-900\/10,
+.light .bg-slate-100\/5,
+.light .bg-slate-900\/5,
+.light header,
+.light .cyber-panel {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #e2e8f0 !important;
+}
+
+.light .text-slate-100,
+.light .text-slate-200,
+.light .text-white,
+.light h1, .light h2, .light h3, .light h4, .light h5 {
+  color: #0f172a !important;
+}
+
+.light .text-slate-250,
+.light .text-slate-300,
+.light .text-slate-350,
+.light .text-slate-400,
+.light .text-slate-450,
+.light .text-indigo-200,
+.light .text-indigo-300,
+.light .text-indigo-150 {
+  color: #334155 !important;
+}
+
+.light .text-slate-500,
+.light .text-slate-600,
+.light .text-slate-400\/80 {
+  color: #64748b !important;
+}
+
+.light .text-indigo-400 {
+  color: #0d9488 !important;
+}
+
+.light .text-indigo-200,
+.light .text-indigo-300,
+.light .text-indigo-600,
+.light .text-indigo-500,
+.light .text-indigo-355,
+.light .text-indigo-305,
+.light .text-indigo-150 {
+  color: #0d9488 !important;
+}
+
+.light .border-white\/10,
+.light .border-white\/5,
+.light .border-white\/20,
+.light .border-slate-800,
+.light .border-slate-900,
+.light .border-white\/30,
+.light .border-indigo-500\/20,
+.light .border-indigo-505\/20,
+.light .border-indigo-505\/30 {
+  border-color: #e2e8f0 !important;
+}
+
+.light .cyber-panel {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+.light .cyber-panel-amber {
+  background: rgba(254, 243, 199, 0.85) !important;
+  border: 1px solid rgba(245, 158, 11, 0.2) !important;
+}
+
+.light .cyber-panel-teal {
+  background: rgba(204, 251, 241, 0.85) !important;
+  border: 1px solid rgba(20, 184, 166, 0.2) !important;
+}
+
+.light .cyber-panel-indigo {
+  background: rgba(240, 253, 250, 0.85) !important;
+  border: 1px solid rgba(13, 148, 136, 0.2) !important;
+}
+
+.light .cyber-panel-rose {
+  background: rgba(255, 228, 230, 0.85) !important;
+  border: 1px solid rgba(244, 63, 94, 0.2) !important;
+}
+
+.light input, .light select, .light textarea {
+  background-color: #ffffff !important;
+  color: #0d1117 !important;
+  border-color: #cbd5e1 !important;
+  border-width: 1px !important;
+}
+
+.light input::placeholder, .light textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+.light .bg-indigo-600 {
+  background-color: #0d9488 !important;
+}
+.light .hover\:bg-indigo-500:hover,
+.light .hover\:bg-indigo-550:hover,
+.light .bg-indigo-600\/80:hover {
+  background-color: #0f766e !important;
+}
+
+.light .focus\:border-indigo-500:focus,
+.light .focus\:ring-indigo-500:focus,
+.light .focus\:border-indigo-600:focus {
+  border-color: #0d9488 !important;
+  outline-color: #0d9488 !important;
+  --tw-ring-color: #0d9488 !important;
+}
+
+.light .bg-emerald-600 {
+  background-color: #059669 !important;
+}
+.light .hover\:bg-emerald-500:hover {
+  background-color: #047857 !important;
+}
+
+.light .hover\:bg-slate-900:hover,
+.light .hover\:bg-slate-800\/50:hover,
+.light .hover\:bg-white\/5:hover,
+.light .hover\:bg-slate-800:hover {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+/* Handle the premium 3D network glow dots opacity on light background */
+.light .bg-amber-500\/8,
+.light .bg-indigo-500\/10,
+.light .bg-teal-500\/6 {
+  opacity: 0.1 !important;
+}
+
+/* Light theme scrollbars */
+.light::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+.light::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border: 2px solid #f1f5f9;
+}
+
+.light .text-slate-850 {
+  color: #0f172a !important;
+}

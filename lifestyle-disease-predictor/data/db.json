@@ -1,0 +1,312 @@
+{
+  "users": {
+    "admin-root": {
+      "id": "admin-root",
+      "firstName": "Admin",
+      "lastName": "Principal",
+      "email": "admin@research.org",
+      "role": "admin",
+      "createdAt": "2026-05-10T17:44:01.998Z"
+    },
+    "doctor-sophia": {
+      "id": "doctor-sophia",
+      "firstName": "Dr. Sophia",
+      "lastName": "Reed",
+      "email": "doctor@research.org",
+      "role": "doctor",
+      "createdAt": "2026-05-10T17:44:01.998Z"
+    },
+    "student-vijay": {
+      "id": "student-vijay",
+      "firstName": "Vijay",
+      "lastName": "Anand",
+      "email": "vijay@test.com",
+      "role": "student",
+      "createdAt": "2026-04-30T17:44:01.998Z"
+    },
+    "student-priya": {
+      "id": "student-priya",
+      "firstName": "Priya",
+      "lastName": "Sharma",
+      "email": "priya@gmail.com",
+      "role": "student",
+      "createdAt": "2026-05-30T17:44:01.998Z"
+    },
+    "user_1781030420178": {
+      "id": "user_1781030420178",
+      "firstName": "Automated",
+      "lastName": "Tester",
+      "email": "participant_1781030420175@university.edu",
+      "role": "student",
+      "createdAt": "2026-06-09T18:40:20.178Z"
+    },
+    "user_1781030477594": {
+      "id": "user_1781030477594",
+      "firstName": "Automated",
+      "lastName": "Tester",
+      "email": "participant_1781030477592@university.edu",
+      "role": "student",
+      "createdAt": "2026-06-09T18:41:17.594Z"
+    },
+    "user_1781030505792": {
+      "id": "user_1781030505792",
+      "firstName": "Automated",
+      "lastName": "Tester",
+      "email": "participant_1781030505736@university.edu",
+      "role": "student",
+      "createdAt": "2026-06-09T18:41:45.792Z"
+    }
+  },
+  "personalDetails": {
+    "student-vijay": {
+      "userId": "student-vijay",
+      "name": "Vijay Anand",
+      "age": 22,
+      "gender": "Male",
+      "presentIllness": "Chronic fatigue, mild evening headaches",
+      "pastIllness": "Seasonal asthma",
+      "otherIssues": "High desk screen-time (studies 10 hours/day)",
+      "contactNumber": "+91-9876543210",
+      "updatedAt": "2026-05-20T17:44:01.998Z"
+    },
+    "student-priya": {
+      "userId": "student-priya",
+      "name": "Priya Sharma",
+      "age": 20,
+      "gender": "Female",
+      "presentIllness": "Mild sleep onset anxiety",
+      "pastIllness": "None",
+      "otherIssues": "Irregular dietary routines",
+      "contactNumber": "+91-8765432109",
+      "updatedAt": "2026-05-30T17:44:01.998Z"
+    }
+  },
+  "assessmentRecords": [
+    {
+      "id": "rec-vijay-1",
+      "userId": "student-vijay",
+      "section": 1,
+      "createdAt": "2026-05-25T17:44:01.998Z",
+      "responses": {
+        "steps": {
+          "questionnaireId": "steps",
+          "answers": {
+            "steps_1": 4,
+            "steps_2": 4,
+            "steps_3": 3,
+            "steps_4": 4
+          },
+          "score": 15,
+          "maxScore": 16,
+          "interpretation": "High Risk NCD parameters detected",
+          "submittedAt": "2026-05-25T17:44:01.998Z"
+        },
+        "ipaq": {
+          "questionnaireId": "ipaq",
+          "answers": {
+            "ipaq_1": 4,
+            "ipaq_2": 4,
+            "ipaq_3": 4
+          },
+          "score": 12,
+          "maxScore": 12,
+          "interpretation": "Severe Sedentary Behavior",
+          "submittedAt": "2026-05-25T17:44:01.998Z"
+        },
+        "psqi": {
+          "questionnaireId": "psqi",
+          "answers": {
+            "psqi_1": 3,
+            "psqi_2": 3,
+            "psqi_3": 3
+          },
+          "score": 9,
+          "maxScore": 9,
+          "interpretation": "Severe Schlafstörung / Pathology Risk",
+          "submittedAt": "2026-05-25T17:44:01.998Z"
+        },
+        "phq9": {
+          "questionnaireId": "phq9",
+          "answers": {
+            "phq9_1": 2,
+            "phq9_2": 2,
+            "phq9_3": 3,
+            "phq9_4": 3
+          },
+          "score": 10,
+          "maxScore": 12,
+          "interpretation": "Moderate Depression Risk",
+          "submittedAt": "2026-05-25T17:44:01.998Z"
+        }
+      },
+      "aiPrediction": {
+        "riskLevel": "High",
+        "primaryRisks": [
+          "Cardiovascular strain",
+          "NCD Pre-Hypertension",
+          "Severe Sleep Deprivation",
+          "Somatic Fatigue Syndromes"
+        ],
+        "alertMessage": "HIGH RISK WARNING: Combined sedentary profile and intense sleep deprivation increase metabolic load. Early clinical pre-states likely.",
+        "systemAnalyses": [
+          {
+            "system": "Cardiorespiratory System",
+            "details": "Potential strain due to zero physical exercise and daily heavy tobacco use.",
+            "status": "Critical"
+          },
+          {
+            "system": "Circadian Rhythm",
+            "details": "Average night sleep <5 hours. High risk of clinical sleep apnea and social jetlag.",
+            "status": "Critical"
+          },
+          {
+            "system": "Metabolic Status",
+            "details": "Diet loaded with sodium and zero daily fruit servings. Risk of early insulin resistance.",
+            "status": "At Risk"
+          },
+          {
+            "system": "Mental Harmony",
+            "details": "Anxious and depressive traits (PHQ-9 = 10) requiring guided relaxation and counselor help.",
+            "status": "At Risk"
+          }
+        ],
+        "recommendations": [
+          "Urgent lifestyle modifications: halt all immediate smoking and replace with nicotine replacement therapy.",
+          "Target at least 150 minutes/week of light, consistent walking (IPAQ optimization).",
+          "Ensure screen curfew starts 90 minutes prior to bedtime to boost PSQI latency scores.",
+          "Clinical consultation recommended to inspect basic lipid profiles and glycated hemoglobin (HbA1c)."
+        ],
+        "summary": "Primary assessment reveals significant sedentary markers combined with high sodium and tobacco use. These factors amplify overall cardiovascular risk.",
+        "generatedAt": "2026-05-25T17:44:01.998Z"
+      }
+    },
+    {
+      "id": "rec-vijay-2",
+      "userId": "student-vijay",
+      "section": 1,
+      "createdAt": "2026-06-09T17:39:01.999Z",
+      "responses": {
+        "steps": {
+          "questionnaireId": "steps",
+          "answers": {
+            "steps_1": 2,
+            "steps_2": 1,
+            "steps_3": 2,
+            "steps_4": 4
+          },
+          "score": 9,
+          "maxScore": 16,
+          "interpretation": "Moderate NCD Risk Indicators",
+          "submittedAt": "2026-06-09T17:39:01.999Z"
+        },
+        "ipaq": {
+          "questionnaireId": "ipaq",
+          "answers": {
+            "ipaq_1": 1,
+            "ipaq_2": 1,
+            "ipaq_3": 0
+          },
+          "score": 2,
+          "maxScore": 12,
+          "interpretation": "Active / Healthy IPAQ scoring",
+          "submittedAt": "2026-06-09T17:39:01.999Z"
+        },
+        "psqi": {
+          "questionnaireId": "psqi",
+          "answers": {
+            "psqi_1": 1,
+            "psqi_2": 1,
+            "psqi_3": 0
+          },
+          "score": 2,
+          "maxScore": 9,
+          "interpretation": "Good Sleep Quality index",
+          "submittedAt": "2026-06-09T17:39:01.999Z"
+        },
+        "phq9": {
+          "questionnaireId": "phq9",
+          "answers": {
+            "phq9_1": 1,
+            "phq9_2": 1,
+            "phq9_3": 1,
+            "phq9_4": 1
+          },
+          "score": 4,
+          "maxScore": 12,
+          "interpretation": "Minimal/Normal Distress index",
+          "submittedAt": "2026-06-09T17:39:01.999Z"
+        }
+      },
+      "aiPrediction": {
+        "riskLevel": "Moderate",
+        "primaryRisks": [
+          "Residual vascular risk",
+          "Hereditary risk loading"
+        ],
+        "alertMessage": "MODERATE ALERT: Substantial clinical progression recorded from last 15 days. Active physical scores protect metabolic systems.",
+        "systemAnalyses": [
+          {
+            "system": "Cardiorespiratory System",
+            "details": "Excellent evolution on physical activity. Residual cardiovascular risk stems from previous habits.",
+            "status": "At Risk"
+          },
+          {
+            "system": "Circadian Rhythm",
+            "details": "Sleep duration restored to >7 hours. Normal neural recuperation active.",
+            "status": "Healthy"
+          },
+          {
+            "system": "Metabolic Status",
+            "details": "Improved whole fruit consumption. Sodium intake remains moderately high.",
+            "status": "Healthy"
+          },
+          {
+            "system": "Mental Harmony",
+            "details": "PHQ-9 score down from 10 to 4. Drastic reductions in cognitive anxiety levels.",
+            "status": "Healthy"
+          }
+        ],
+        "recommendations": [
+          "Maintain current high physical activity rate (IPAQ active state).",
+          "Further reduce sodium bounds to prevent arterial hardening.",
+          "Keep screening lipid markers on regular clinical cycles.",
+          "Adhere to active stress coping exercises twice weekly."
+        ],
+        "summary": "Excellent lifestyle evolution. Major physical targets achieved with stable psychological profiles. Family history is current primary threat factor.",
+        "generatedAt": "2026-06-09T17:39:01.999Z"
+      }
+    }
+  ],
+  "enquiryThreads": {
+    "student-vijay": {
+      "id": "student-vijay",
+      "studentName": "Vijay Anand",
+      "studentEmail": "vijay@test.com",
+      "lastUpdated": "2026-06-09T17:44:01.999Z",
+      "messages": [
+        {
+          "id": "m1",
+          "senderId": "student-vijay",
+          "senderName": "Vijay Anand",
+          "text": "Hello, I wanted to ask about the locks. Does the WHO STEPS really lock for 30 days?",
+          "timestamp": "2026-06-08T17:44:01.999Z"
+        },
+        {
+          "id": "m2",
+          "senderId": "doctor-sophia",
+          "senderName": "Dr. Sophia Reed",
+          "text": "Yes, Vijay! Lifestyle assessment standards like WHO STEPS monitor chronic developments. Submitting them more than once a month interferes with epidemiological research consistency.",
+          "timestamp": "2026-06-08T18:44:01.999Z",
+          "isAdminOrDoctorAnswer": true
+        },
+        {
+          "id": "m3",
+          "senderId": "student-vijay",
+          "senderName": "Vijay Anand",
+          "text": "Ah, makes total sense. I will focus on the recommendations. Thank you doctor!",
+          "timestamp": "2026-06-09T17:44:01.999Z"
+        }
+      ]
+    }
+  }
+}

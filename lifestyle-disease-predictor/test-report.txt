@@ -1,0 +1,42 @@
+====================================================
+CLINICAL RISK INTELLIGENCE AUTOMATED TEST SUITE REPORT
+Executed At: 2026-06-09T18:41:45.820Z
+====================================================
+Summary:
+Total Tests: 11
+Passed: 11
+Failed: 0
+
+Results Breakdown:
+[1] [SYSTEM] [PASSED] Verify Database File Presence & Format
+    Details: Loaded db.json successfully (6 active users).
+
+[2] [SYSTEM] [PASSED] Verify .env & Env Examples Schema Consistency
+    Details: .env.example contains essential GEMINI_API_KEY environment declaration.
+
+[3] [SYSTEM] [PASSED] Verify Production Build Output Folder (dist) Prep
+    Details: package.json contains correct server compilation scripts.
+
+[4] [SMOKE] [PASSED] Ping Local Port Gateway & Static App Index
+    Details: Server is ALIVE and serving HTML on port 3000!
+
+[5] [INTEGRATION] [PASSED] Enforce Admin Passwords Security Check (Negative Test)
+    Details: Correctly blocked access. Server message: "Administrative login failed: Incorrect secure password."
+
+[6] [INTEGRATION] [PASSED] Enforce Admin Multi-Factor Authentication Check (Negative Test)
+    Details: Correctly blocked access. Server message: "Administrative login failed: Invalid secure verification code (MFA token)."
+
+[7] [INTEGRATION] [PASSED] Perform Admin Authentication & Retrieve Session Token (Positive Test)
+    Details: Successfully logged in Admin! Auth token received: eyJ1c2VySWQiOiJ...
+
+[8] [INTEGRATION] [PASSED] Enforce Clinician Password Security Check (Negative Test)
+    Details: Correctly blocked access. Server message: "Clinical login failed: Incorrect secure clinician password."
+
+[9] [INTEGRATION] [PASSED] Perform Clinician Authentication & Retrieve Session Token (Positive Test)
+    Details: Successfully logged in Doctor! Clinician email: doctor@research.org
+
+[10] [INTEGRATION] [PASSED] Register Dynamic Research Participant Account
+    Details: Created user ID: user_1781030505792, email: participant_1781030505736@university.edu
+
+[11] [INTEGRATION] [PASSED] Enforce Participant Password Controls (Successful Verification)
+    Details: Authorized participant session token: eyJ1c2VySWQiOiJ...

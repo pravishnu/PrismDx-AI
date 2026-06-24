@@ -1,0 +1,76 @@
+{
+  "timestamp": "2026-06-09T18:41:45.819Z",
+  "metrics": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0
+  },
+  "scenarios": [
+    {
+      "category": "SYSTEM",
+      "name": "Verify Database File Presence & Format",
+      "status": "PASSED",
+      "details": "Loaded db.json successfully (6 active users)."
+    },
+    {
+      "category": "SYSTEM",
+      "name": "Verify .env & Env Examples Schema Consistency",
+      "status": "PASSED",
+      "details": ".env.example contains essential GEMINI_API_KEY environment declaration."
+    },
+    {
+      "category": "SYSTEM",
+      "name": "Verify Production Build Output Folder (dist) Prep",
+      "status": "PASSED",
+      "details": "package.json contains correct server compilation scripts."
+    },
+    {
+      "category": "SMOKE",
+      "name": "Ping Local Port Gateway & Static App Index",
+      "status": "PASSED",
+      "details": "Server is ALIVE and serving HTML on port 3000!"
+    },
+    {
+      "category": "INTEGRATION",
+      "name": "Enforce Admin Passwords Security Check (Negative Test)",
+      "status": "PASSED",
+      "details": "Correctly blocked access. Server message: \"Administrative login failed: Incorrect secure password.\""
+    },
+    {
+      "category": "INTEGRATION",
+      "name": "Enforce Admin Multi-Factor Authentication Check (Negative Test)",
+      "status": "PASSED",
+      "details": "Correctly blocked access. Server message: \"Administrative login failed: Invalid secure verification code (MFA token).\""
+    },
+    {
+      "category": "INTEGRATION",
+      "name": "Perform Admin Authentication & Retrieve Session Token (Positive Test)",
+      "status": "PASSED",
+      "details": "Successfully logged in Admin! Auth token received: eyJ1c2VySWQiOiJ..."
+    },
+    {
+      "category": "INTEGRATION",
+      "name": "Enforce Clinician Password Security Check (Negative Test)",
+      "status": "PASSED",
+      "details": "Correctly blocked access. Server message: \"Clinical login failed: Incorrect secure clinician password.\""
+    },
+    {
+      "category": "INTEGRATION",
+      "name": "Perform Clinician Authentication & Retrieve Session Token (Positive Test)",
+      "status": "PASSED",
+      "details": "Successfully logged in Doctor! Clinician email: doctor@research.org"
+    },
+    {
+      "category": "INTEGRATION",
+      "name": "Register Dynamic Research Participant Account",
+      "status": "PASSED",
+      "details": "Created user ID: user_1781030505792, email: participant_1781030505736@university.edu"
+    },
+    {
+      "category": "INTEGRATION",
+      "name": "Enforce Participant Password Controls (Successful Verification)",
+      "status": "PASSED",
+      "details": "Authorized participant session token: eyJ1c2VySWQiOiJ..."
+    }
+  ]
+}
